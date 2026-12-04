@@ -207,7 +207,7 @@ export default function MockTestSeries({ onAttempt }: Props) {
         <div>
           <span className="section-kicker">YOUR COACHING TEST SERIES</span>
           <h2>Your mock test series.</h2>
-          <p>All 15 coaching tests, arranged chronologically. Upload each original paper and attempt a fresh random question set from the website question bank.</p>
+          <p>All 17 coaching tests, arranged chronologically. Upload each original paper and attempt a fresh random question set from the website question bank.</p>
         </div>
         <span className="mock-series-count">{scoresLoading ? 'LOADING MARKS' : scoreLoadFailed ? 'MARKS UNAVAILABLE' : `${scoredCount} / ${MOCK_TEST_SERIES.length} SCORED`}</span>
       </div>
