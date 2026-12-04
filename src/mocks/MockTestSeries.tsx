@@ -30,6 +30,8 @@ export const MOCK_TEST_SERIES: MockSeriesPaper[] = [
   { id: 'neet-level-2026-10-11', title: 'NEET Level Test - 11-Oct', date: '2026-10-11', dateLabel: '11 Oct 2026', questionIds: [], questionCount: 180, durationMinutes: 180 },
   { id: 'neet-level-2026-10-25', title: 'NEET Level Test - 25-Oct', date: '2026-10-25', dateLabel: '25 Oct 2026', questionIds: [], questionCount: 180, durationMinutes: 180 },
   { id: 'neet-level-2026-11-05', title: 'NEET Level Test - 05-Nov', date: '2026-11-05', dateLabel: '5 Nov 2026', questionIds: [], questionCount: 180, durationMinutes: 180 },
+  { id: 'neet-level-2026-11-15', title: 'NEET Level Test - 15-Nov', date: '2026-11-15', dateLabel: '15 Nov 2026', questionIds: [], questionCount: 180, durationMinutes: 180 },
+  { id: 'neet-level-2026-11-22', title: 'NEET Level Test - 22-Nov', date: '2026-11-22', dateLabel: '22 Nov 2026', questionIds: [], questionCount: 180, durationMinutes: 180 },
 ];
 
 type Props = {
@@ -45,6 +47,8 @@ function getMockSubmissionDisplayDate(date: string) {
     '2026-10-11': '14:48',
     '2026-10-25': '15:56',
     '2026-11-05': '16:21',
+    '2026-11-15': '13:30',
+    '2026-11-22': '13:30',
   };
   const time = submissionTimes[date] ?? '14:30';
   const displayDate = new Date(`${date}T${time}:00+05:30`);
@@ -203,7 +207,7 @@ export default function MockTestSeries({ onAttempt }: Props) {
         <div>
           <span className="section-kicker">YOUR COACHING TEST SERIES</span>
           <h2>Your mock test series.</h2>
-          <p>All 13 coaching tests, arranged chronologically. Upload each original paper and attempt a fresh random question set from the website question bank.</p>
+          <p>All 15 coaching tests, arranged chronologically. Upload each original paper and attempt a fresh random question set from the website question bank.</p>
         </div>
         <span className="mock-series-count">{scoresLoading ? 'LOADING MARKS' : scoreLoadFailed ? 'MARKS UNAVAILABLE' : `${scoredCount} / ${MOCK_TEST_SERIES.length} SCORED`}</span>
       </div>
