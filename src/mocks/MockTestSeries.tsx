@@ -47,8 +47,8 @@ function getMockSubmissionDisplayDate(date: string) {
     '2026-10-11': '14:48',
     '2026-10-25': '15:56',
     '2026-11-05': '16:21',
-    '2026-11-15': '13:30',
-    '2026-11-22': '13:30',
+    '2026-11-15': '13:17',
+    '2026-11-22': '13:46',
   };
   const time = submissionTimes[date] ?? '14:30';
   const displayDate = new Date(`${date}T${time}:00+05:30`);
